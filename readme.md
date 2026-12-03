@@ -137,7 +137,7 @@ To deploy the infrastructure:
 6. Apply the configuration.
 
 ```bash
-git clone <YOUR_REPOSITORY_URL>
+git clone <https://github.com/sameer9927/AWS-Infrastructure-Automation-with-Terraform-VPC-Networking-IAM-EC2-Provisioning.git>
 cd AWS-Infrastructure-Automation
 
 terraform init
